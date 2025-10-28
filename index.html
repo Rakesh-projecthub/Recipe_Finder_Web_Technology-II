@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Recipe Finder</title>
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- FontAwesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Framer Motion (for React) is not available via CDN, but animation can be handled with CSS or JS -->
+  <!-- React and ReactDOM CDN -->
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <!-- Babel for JSX -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    body { background: #f8fafc; }
+    .card-3d { transition: transform 0.3s cubic-bezier(.25,.8,.25,1), box-shadow 0.3s; box-shadow: 0 8px 32px rgba(0,0,0,0.12); border-radius: 1.5rem; }
+    .card-3d:hover { transform: scale(1.04) rotateY(6deg) translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,0.18); }
+    .btn-glow { box-shadow: 0 0 8px #0d6efd88, 0 0 16px #0d6efd44; border-radius: 2rem; }
+    .gradient-bg { background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%); }
+    .input-visible { background: #fff; color: #222; border: 1px solid #ced4da; }
+    .input-visible:focus { background: #fff; color: #222; border-color: #0d6efd; box-shadow: 0 0 0 0.2rem #0d6efd33; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Load all components/pages before App.js so window.Navbar, window.Home, etc. are defined -->
+  <script type="text/babel" src="src/components/Navbar.js"></script>
+  <script type="text/babel" src="src/components/LoginModal.js"></script>
+  <script type="text/babel" src="src/components/RegisterModal.js"></script>
+  <script type="text/babel" src="src/components/RecipeCard.js"></script>
+  <script type="text/babel" src="src/components/DataChart.js"></script>
+  <script type="text/babel" src="src/pages/Home.js"></script>
+  <script type="text/babel" src="src/pages/Recipes.js"></script>
+  <script type="text/babel" src="src/pages/Favourites.js"></script>
+  <script type="text/babel" src="src/pages/Support.js"></script>
+  <script type="text/babel" src="src/services/RecipeService.js"></script>
+  <!-- Main React App should be loaded last -->
+  <script type="text/babel" src="src/App.js"></script>
+</body>
+</html>
